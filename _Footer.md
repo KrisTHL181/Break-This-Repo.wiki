@@ -1,0 +1,1 @@
+https://github.com/KrisTHL181/Break-This-Repo/wiki/Nothing-to-write
